@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FOOTBALL HUB | Scores, News, Teams &amp; Players</title>
+<meta name="description" content="Football Hub: a football media platform with scores, news, leagues, clubs, players and gallery. Demo content.">
+<meta name="keywords" content="football, soccer, scores, news, Premier League, Champions League, La Liga">
+<meta property="og:title" content="FOOTBALL HUB">
+<meta property="og:description" content="Scores, news, leagues, clubs and players in one place.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070d14">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <a class="brand" href="#top"><img src="assets/logos/logo.svg" alt="" width="32" height="32">FOOTBALL <b>HUB</b></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#scores">Scores</a><a href="#news">News</a><a href="#leagues">Leagues</a><a href="#teams">Teams</a><a href="#players">Players</a><a href="#gallery">Gallery</a>
+  </nav>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search teams, players, news…" aria-label="Search">
+    <button id="theme" class="icon" aria-label="Toggle theme">◐</button>
+    <button id="burger" class="icon burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <img class="hero-bg" src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1800&q=70" alt="Floodlit football stadium" data-fb>
+  <div class="hero-in">
+    <p class="pill">Matchday never stops</p>
+    <h1>The game,<br>all in one hub.</h1>
+    <p class="lead">Scores, stories, clubs and players from the leagues that matter.</p>
+    <div class="cta"><a class="btn" href="#scores">See fixtures</a><a class="btn ghost" href="#news">Read the news</a></div>
+  </div>
+  <div class="ticker" aria-label="Competitions"><span id="tick"></span></div>
+</section>
+
+<section id="scores" class="sec">
+  <div class="head"><h2>Scores &amp; fixtures</h2><p class="demo">Demo data: sample fixtures, not real match results.</p></div>
+  <div class="chips" id="leagueChips" role="group" aria-label="League filter"></div>
+  <div class="status-tabs" id="statusTabs"><button class="on" data-s="all">All</button><button data-s="FT">Results</button><button data-s="NS">Upcoming</button></div>
+  <div class="grid cards" id="matches"></div>
+</section>
+
+<section id="news" class="sec alt">
+  <div class="head"><h2>Football news</h2><p class="demo">Sample stories for layout purposes.</p></div>
+  <div class="chips" id="newsChips"></div>
+  <div class="news-wrap">
+    <div class="grid news" id="newsGrid"></div>
+    <aside class="trend"><h3>Trending</h3><ol id="trending"></ol></aside>
+  </div>
+</section>
+
+<section id="leagues" class="sec">
+  <div class="head"><h2>Competitions</h2></div>
+  <div class="grid leagues" id="leagueGrid"></div>
+</section>
+
+<section id="teams" class="sec alt">
+  <div class="head"><h2>Clubs</h2><button class="btn ghost sm" id="clearTeam">Clear club filter</button></div>
+  <div class="grid teams" id="teamGrid"></div>
+</section>
+
+<section id="players" class="sec">
+  <div class="head"><h2>Players</h2><p class="demo">Illustrative stats, not official records.</p></div>
+  <div class="grid players" id="playerGrid"></div>
+</section>
+
+<section id="gallery" class="sec alt">
+  <div class="head"><h2>Gallery</h2></div>
+  <div class="chips" id="galChips"></div>
+  <div class="gallery" id="galGrid"></div>
+</section>
+</main>
+
+<footer class="foot"><div><b>FOOTBALL HUB</b><p>Demo project. Team names belong to their owners; no affiliation.</p></div><a href="#top">Back to top</a></footer>
+<button id="toTop" class="totop" aria-label="Back to top">↑</button>
+<div id="modal" class="modal" hidden><div class="box" id="modalBox"></div></div>
+<script src="script.js"></script>
+</body>
+</html>
